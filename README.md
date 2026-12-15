@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá! Eu sou Marcos Emilio 👋
 
-<!--
-**marcosemilio194-hub/marcosemilio194-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Tecnologia em Sistemas para Internet no IFRN – Campus Canguaretama.
 
-Here are some ideas to get you started:
+## 🚀 Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### MercadoNex
+Sistema de gerenciamento para pequenos e médios mercadinhos, desenvolvido em equipe.
+
+**Principais funcionalidades:**
+- Gerenciamento de produtos e estoque.
+- Cadastro de clientes e compras fiadas.
+- Indicadores, gráficos e relatórios (SIG e SAD).
+- Documentação de API com OpenAPI e Swagger.
+
+🔗 [Acessar repositório do MercadoNex](https://github.com/joaogabrieldasilvag6-cloud/MercadoNex)
+
+## 🛠️ Tecnologias
+Python · Django · SQL · MySQL · Git · GitHub
